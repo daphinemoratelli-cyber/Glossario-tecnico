@@ -1,0 +1,52 @@
+body{
+    background-color:#ece4e6;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(51, 39, 1, 0.795);
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+    color:rgba(51, 39, 1, 0.795);
+    text-align:center;
+    margin-bottom: 5%;
+    border: 1px solid ;
+    border-radius: 15px;
+}
+
+.introducao{
+    align-items: center;
+    margin: auto;
+    width: 50%;
+}
+
+.container{
+    background-color: white;
+    width: 60%;
+    height: fit-content;
+    margin: auto;
+    align-items: center;
+    padding: 2%;
+    border-radius: 20px;
+    box-shadow:5px 10px 10px rgba(0, 0, 0, 0.452);
+    font-size: large;
+}
+header{
+    background-image:url(Banner-Site.png);
+    height: 500px;
+    background-size: cover;
+    align-items: center;
+}
+
+.div-imagem{
+    align-items: center;
+    text-align: center;
+    width: fit-content;
+    margin: auto;
+}
+
+.div-imagem img{
+    width: 20%;
+    border-radius: 5px;
+}
